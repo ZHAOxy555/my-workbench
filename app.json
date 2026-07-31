@@ -12,7 +12,9 @@
       "resizeMode": "contain",
       "image": "./assets/splash.png"
     },
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.workbench.app"
@@ -23,7 +25,12 @@
         "backgroundColor": "#1A1A1E"
       },
       "package": "com.workbench.app",
-      "permissions": ["WRITE_EXTERNAL_STORAGE"],
+      "permissions": [
+        "WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.INTERNET"
+      ],
       "edgeToEdgeEnabled": true
     },
     "web": {
@@ -34,8 +41,13 @@
     "plugins": [
       "expo-sqlite",
       "expo-file-system",
-      "expo-document-picker",
-      "expo-sharing"
-    ]
+      "expo-document-picker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "89af2ee3-1ed3-4816-9b78-1bd40f54b156"
+      }
+    },
+    "owner": "xingyez"
   }
 }
