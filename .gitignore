@@ -1,0 +1,19 @@
+# 依赖
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# 原生构建产物
+android/
+ios/
+
+# 环境与缓存
+.env
+*.log
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
